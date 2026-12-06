@@ -4,7 +4,18 @@ A setting says “show six rows,” but the window still shows three. Give Qt Ey
 
 Use it for clipped text, crowded controls, table rows, or panels that do not open and close as expected. It works with **Qt Widgets and PySide6**. It does not cover QML or prove how an app looks on a real display.
 
-## Add the skill
+## Install in Codex
+
+Install the plugin with the Codex CLI. The first command adds the GitHub repo to your plugin sources.
+
+```sh
+codex plugin marketplace add Belalkf/give-qt-eyes
+codex plugin add give-qt-eyes@give-qt-eyes-tools
+```
+
+Open a new Codex chat after installing. The plugin includes the skill and its capture helpers. Run the helpers with the Python and PySide6 setup your app already uses.
+
+## Add the skill to another agent
 
 You need Node.js 22.20 or later for this command:
 

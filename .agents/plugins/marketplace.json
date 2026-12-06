@@ -1,0 +1,20 @@
+{
+  "name": "give-qt-eyes-tools",
+  "interface": {
+    "displayName": "Give Qt Eyes"
+  },
+  "plugins": [
+    {
+      "name": "give-qt-eyes",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

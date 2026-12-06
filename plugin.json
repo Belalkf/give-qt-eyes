@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "give-qt-eyes",
+  "version": "0.1.0",
+  "description": "Check Qt Widgets layouts with screenshots and measurements.",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Give Qt Eyes",
+        "shortDescription": "Check Qt Widgets layouts with screenshots and measurements.",
+        "category": "Developer Tools",
+        "defaultPrompt": [
+          "Check a clipped row or label in my PySide6 app using an existing test."
+        ],
+        "longDescription": "Check clipped text, crowded controls, and missing rows in a Qt Widgets app. Use your existing PySide6 tests to save screenshots and measure what fits before and after a change.",
+        "websiteURL": "https://github.com/Belalkf/give-qt-eyes",
+        "supportURL": "https://github.com/Belalkf/give-qt-eyes/issues",
+        "brandColor": "#205981",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  },
+  "repository": "https://github.com/Belalkf/give-qt-eyes",
+  "keywords": [
+    "qt",
+    "pyside6",
+    "ui-testing",
+    "codex-plugin"
+  ]
+}
