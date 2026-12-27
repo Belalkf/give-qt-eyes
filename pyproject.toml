@@ -8,13 +8,12 @@ version = "0.1.0"
 description = "Check Qt layouts with screenshots and saved measurements"
 readme = "README.md"
 requires-python = ">=3.9"
-license = {text = "MIT"}
+license = {text = "MIT NON-AI"}
 authors = [{name = "Belal Alkufri"}]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Environment :: Console",
   "Intended Audience :: Developers",
-  "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Topic :: Software Development :: Testing",
 ]
@@ -35,4 +34,4 @@ packages = ["give_qt_eyes", "give_qt_eyes._skill"]
 package-dir = {give_qt_eyes = "src/give_qt_eyes", "give_qt_eyes._skill" = "skills/give-qt-eyes"}
 
 [tool.setuptools.package-data]
-"give_qt_eyes._skill" = ["SKILL.md", "agents/*.yaml", "references/*.md", "scripts/*.py"]
+"give_qt_eyes._skill" = ["LICENSE", "LICENSE-TEMPLATE", "SKILL.md", "agents/*.yaml", "references/*.md", "scripts/*.py"]
