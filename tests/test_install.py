@@ -20,6 +20,8 @@ class SkillInstallationTests(unittest.TestCase):
         self.assertEqual(install_skill(destination), destination)
         for name in RESOURCE_FILES:
             self.assertTrue((destination/name).is_file(), name)
+        self.assertIn('MIT NON-AI License', (destination/'LICENSE').read_text())
+        self.assertIn('Aleksandar Prokopec', (destination/'LICENSE-TEMPLATE').read_text())
         original = (destination/'SKILL.md').read_bytes()
         (destination/'local-note').write_text('keep')
         with self.assertRaises(FileExistsError):

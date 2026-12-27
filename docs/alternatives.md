@@ -8,7 +8,7 @@ You may already have most of what you need. Give Qt Eyes uses normal Qt tests an
 | [Qt QWidget APIs](https://doc.qt.io/qtforpython-6/PySide6/QtWidgets/QWidget.html) | Read widget sizes and positions, check visibility, and draw widget contents. These supply the measurements used here. |
 | [qt-testing in SLEAP](https://github.com/talmolab/sleap/tree/develop/.claude/skills/qt-testing) | A useful Qt testing skill to compare with your existing workflow. Check its current instructions before use. |
 
-Give Qt Eyes adds saved comparison records and a small skill that follows the user's complaint through normal controls. It is not a new test runner. No code from these projects is included. Original project files use MIT; Qt keeps its [own licence terms](https://doc.qt.io/qtforpython-6/licenses.html).
+Give Qt Eyes adds saved comparison records and a small skill that follows the user's complaint through normal controls. It is not a new test runner. No code from these projects is included. Original project files use MIT NON-AI; Qt keeps its [own licence terms](https://doc.qt.io/qtforpython-6/licenses.html).
 
 ## What the earlier trial showed
 
