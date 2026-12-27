@@ -39,6 +39,8 @@ Install this version from GitHub. You need Python 3.9+ and Git:
 python -m pip install 'git+https://github.com/Belalkf/give-qt-eyes.git@v0.1.0'
 ```
 
+This tag is the earlier MIT release.
+
 Inside an existing app test, after the layout is ready:
 
 ```python
@@ -68,4 +70,4 @@ You get the measured changes, not an automatic pass or fail. Review the images t
 
 See [the Python guide](https://github.com/Belalkf/give-qt-eyes/blob/main/docs/python-tool.md), [support and limits](https://github.com/Belalkf/give-qt-eyes/blob/main/docs/support.md), or [how this fits with other tools](https://github.com/Belalkf/give-qt-eyes/blob/main/docs/alternatives.md). Want to help? Read [Contributing](https://github.com/Belalkf/give-qt-eyes/blob/main/CONTRIBUTING.md). Use [private reporting](https://github.com/Belalkf/give-qt-eyes/security/advisories/new) for security problems.
 
-Licensed under [MIT NON-AI](https://github.com/Belalkf/give-qt-eyes/blob/main/LICENSE). Earlier releases keep their original MIT terms. Qt and other tools keep their own licences. The [license template](https://github.com/Belalkf/give-qt-eyes/blob/main/LICENSE-TEMPLATE) keeps its author's notice.
+Licensed under [MIT NON-AI](https://github.com/Belalkf/give-qt-eyes/blob/main/LICENSE). Earlier releases keep their original MIT terms. The plugin manifest calls the current license `LicenseRef-MIT-NON-AI`. Qt and other tools keep their own licences. The [license template](https://github.com/Belalkf/give-qt-eyes/blob/main/LICENSE-TEMPLATE) keeps its author's notice.

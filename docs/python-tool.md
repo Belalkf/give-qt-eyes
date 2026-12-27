@@ -10,6 +10,8 @@ You need Python 3.9+ and Git. Install version 0.1.0 from GitHub in the Python en
 python -m pip install 'git+https://github.com/Belalkf/give-qt-eyes.git@v0.1.0'
 ```
 
+This tag is the earlier MIT release.
+
 If that environment has no PySide6 installation, you can request the optional Qt dependency:
 
 ```sh
